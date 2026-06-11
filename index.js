@@ -13,7 +13,10 @@ app.get('/login' , (req , res) => {
 
 })
 
+app.get('/youtube' , (req , res) => {
+    res.send('<h2>You are Logged Into YouTube</h2>'); // Can also send HTML elements like this
 
+})
 
 app.listen(process.env.PORT, () => {
   console.log(`Example app listening on port ${process.env.PORT}`);
